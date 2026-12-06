@@ -4,7 +4,7 @@ End-to-end ML application (Devixo Solutions AI/ML Internship — Task 04).
 Predicts a student's **final grade (0–20)** and **pass/fail probability** from academic, family and lifestyle data,
 served through an interactive Streamlit app.
 
-**Live demo:** _add your Streamlit Cloud link here_
+**Live demo:** https://9arzhd3bh9xnwr2adohtzv.streamlit.app/
 
 ## Dataset
 UCI *Student Performance* (Mathematics) — 395 students, 33 attributes (Cortez & Silva, 2008).
