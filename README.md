@@ -4,12 +4,6 @@
 
 **An end-to-end machine learning application that predicts a student's final grade and pass/fail probability — from raw data to a deployed Streamlit app.**
 
-[![Python](https://img.shields.io/badge/Python-3.10+-3776AB?logo=python&logoColor=white)](https://www.python.org/)
-[![scikit-learn](https://img.shields.io/badge/scikit--learn-Pipeline-F7931E?logo=scikitlearn&logoColor=white)](https://scikit-learn.org/)
-[![Streamlit](https://img.shields.io/badge/Streamlit-App-FF4B4B?logo=streamlit&logoColor=white)](https://streamlit.io/)
-
-### 🚀 [Live Demo](https://YOUR-APP-NAME.streamlit.app) &nbsp;·&nbsp; 📓 [Colab Notebook](Student_Performance_Prediction.ipynb)
-
 </div>
 
 > Built for the **Devixo Solutions AI/ML Internship — Task 04: End-to-End ML Application with Deployment**.
